@@ -1,0 +1,250 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.page-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4b747f 0%, #3d626c 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.signup-card {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 630px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
+}
+
+/* Header */
+.card-header {
+  background-color: #eff0f1;
+  padding: 22px 20px;
+  text-align: center;
+  border-bottom: 1px solid #dddddd;
+}
+
+.card-header h1 {
+  font-size: 26px;
+  font-weight: 600;
+  color: #666666;
+}
+
+/* Body */
+.card-body {
+  padding: 24px 36px 18px;
+}
+
+.form-row {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 16px;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.full-width {
+  width: 100%;
+}
+
+.form-group > label {
+  color: #1bba93;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+/* Standard Inputs */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  height: 36px;
+  padding: 6px 10px;
+  border: 1px solid #d6d6d6;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #333333;
+  background-color: #ffffff;
+  outline: none;
+}
+
+textarea {
+  height: 92px;
+  resize: both;
+}
+
+input::placeholder {
+  color: #cccccc;
+  font-size: 14px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #1bba93;
+}
+
+/* Custom Select Dropdown Arrow */
+.select-wrapper {
+  position: relative;
+}
+
+.select-wrapper select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 28px;
+  cursor: pointer;
+}
+
+.select-wrapper::after {
+  content: "▲\A▼";
+  white-space: pre;
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 7px;
+  line-height: 1.1;
+  color: #333333;
+  pointer-events: none;
+}
+
+/* Radio & Checkbox Options */
+.options-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 32px;
+}
+
+.hobbies-row {
+  gap: 8px;
+}
+
+.choice-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  color: #555555;
+  font-weight: 400;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.choice-label input[type="radio"],
+.choice-label input[type="checkbox"] {
+  accent-color: #1bba93;
+  width: 13px;
+  height: 13px;
+  cursor: pointer;
+}
+
+/* Custom Income Slider & 20K Badge */
+.slider-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 36px;
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  flex: 1;
+  height: 5px;
+  background: #b5b5b5;
+  border-radius: 3px;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1px solid #999999;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1px solid #999999;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+.income-badge {
+  background-color: #1bba93;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 5px 8px;
+  border-radius: 4px;
+  line-height: 1;
+}
+
+/* File Upload Button Styling */
+.file-control {
+  font-size: 13px;
+  color: #555555;
+  padding-top: 5px;
+}
+
+.file-control::file-selector-button {
+  background-color: #f3f3f3;
+  border: 1px solid #b5b5b5;
+  border-radius: 3px;
+  padding: 3px 8px;
+  font-size: 12px;
+  color: #333333;
+  margin-right: 6px;
+  cursor: pointer;
+}
+
+/* Footer */
+.card-footer {
+  background-color: #eff0f1;
+  padding: 14px 36px;
+  border-top: 1px solid #dddddd;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn-create {
+  background-color: #1bba93;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 24px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-create:hover {
+  background-color: #17a380;
+}
